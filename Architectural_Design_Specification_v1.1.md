@@ -6,7 +6,8 @@
 
 ### **1.2 주요 구성**
 헥사고날 아키텍처는 "포트와 어댑터" 모델이라고도 불리며 다음과 같은 주요 요소로 구성됩니다.
-![image](https://github.com/user-attachments/assets/dae00e10-2edf-48d1-a38e-7da1b3c49057)
+![image](https://github.com/user-attachments/assets/62e8cf6d-7abc-47a8-badc-df58c99e855e)
+
 
 
 **그림 출처**: https://herbertograca.com/tag/explicit-architecture/
@@ -188,7 +189,8 @@ com.kwang.board
   - 애플리케이션 커스텀 예외 클래스 정의
 
 ### **2.2 패키지 다이어그램**
-![package drawio](https://github.com/user-attachments/assets/b287db54-ee73-4e84-b153-74f0f3325041)
+![package drawio](https://github.com/user-attachments/assets/a6f1fc00-bbdb-456a-a2e4-7b5d42afbf10)
+
 
 
 위의 구조로 구성된 패키지 다이어그램입니다. service는 usecase를 상속받아 구체적인 비즈니스 로직을 구현하는 곳입니다. 구체적인 서비스 구현이 usecase 인터페이스에 따라 동작해야 하기 때문에 service가 usecase를 의존하게 됩니다. 구현체인 service는 domain 계층을 의존하여 비즈니스 로직을 수행하게 됩니다. service는 domain 객체 없이 비즈니스 로직을 구현할 수 없으므로 service는 domain을 의존하게 됩니다. adapters 패키지의 persistence는 실제 데이터베이스와 상호작용하는 계층이며 domain에 정의된 repository 인터페이스를 상속받아 구현체를 제공합니다. Spring Data JPA 등을 사용하여 이러한 리포지토리 인터페이스의 구체적인 구현을 담당하며 이를 통해 persistence는 repository를 의존하게 됩니다. controller는 사용자 요청을 받아 이를 service에 전달하여 처리합니다. 즉 controller는 service 계층을 호출하는 역할을 하며 비즈니스 로직은 service에서 처리되기 때문에 controller가 service를 의존하게 됩니다. 그리고 각 application과 adapters 계층에서 global을 호출하여 사용하며 의존성을 가지게 됩니다. 
