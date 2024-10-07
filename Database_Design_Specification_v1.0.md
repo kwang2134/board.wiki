@@ -8,7 +8,7 @@
 아래는 구성된 다이어그램입니다.
 
 
-![database](https://github.com/user-attachments/assets/65951d50-3efd-46b2-a130-c5bd16829586)
+![database](https://github.com/user-attachments/assets/bd6d583e-4c8d-4b2b-a817-55a31f7c3d2d)
 
 
 엔티티가 몇 개 없는 간단한 프로젝트다 보니 다이어그램도 간결하게 구성되었습니다. 뽑아낸 엔티티에서 photos 테이블이 추가로 생성되었습니다. photos 테이블은 게시글에 이미지와 같은 파일이 포함될 경우 별도 처리를 위한 테이블입니다. comments와 photos 모두 posts 테이블이 존재하지 않으면 단독으로 존재 불가능한 약한 개체로 post는 필수로 1개 존재하고 photos, comments는 0개 또는 여러 개가 존재 가능한 1 Mandatory to Many Optional 관계입니다. 나머지의 경우 유저는 게시글과 댓글이 없을 수 도 있고 여러 개 일 수 도 있으니 각각 0 to Many Optional 관계를 가집니다. 
