@@ -4,8 +4,9 @@
 
 회원, 비회원, 매니저로 액터를 분류하여 기능을 구성하였고 분석한 기능을 위주로 작성하였습니다.
 
+![Aackage Architecture drawio](https://github.com/user-attachments/assets/86f8bf85-39b5-429a-ae3b-593b69bac960)
 
-![Aackage Architecture drawio](https://github.com/user-attachments/assets/63d9d0d6-035f-416b-b1cd-c191400da601)
+
 
 
 ### **1.1 회원**
