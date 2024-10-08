@@ -13,3 +13,6 @@
 
 ## **4. 데이터베이스 설계서**
 [Database_Design_Specification](Database_Design_Specification_v1.0)
+
+## **5. 클래스 설계서**
+- [Class_Design - Domain](Class_Design_Specification_Domain_v1.0)
