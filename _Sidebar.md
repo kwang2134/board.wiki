@@ -17,3 +17,4 @@
 ## **5. 클래스 설계서**
 - [Class_Design - Domain](Class_Design_Specification_Domain_v1.0)
 - [Class_Design - UseCase](Class_Design_Specification_UseCase_v1.0)
+- [Class_Design - Application](Class_Design_Specification_Application_v1.0)
