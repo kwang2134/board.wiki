@@ -10,4 +10,4 @@
 * 2024.10.05: Modified - A new package added to Architectural_Design_Specification_v1.1.md
 * 2024.10.08: A new file - Class_Design_Specification_Domain_v1.0.md has been added.
 * 2024.10.12: A new file - Class_Design_Specification_UseCase_v1.0.md has been added.
-* 2024.10.12: A new file - Class_Design_Specification_Application_v1.0.md has been added.
+* 2024.10.27: A new file - Class_Design_Specification_Application_v1.0.md has been added.
