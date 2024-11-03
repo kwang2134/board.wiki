@@ -36,8 +36,7 @@ Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 �
 ### **3.3 application.service.PostService**
 Post 도메인의 비즈니스 로직이 정의된 클래스입니다. PostCrudUseCase 인터페이스와 RecommendPostUsecase 인터페이스를 상속받아 구현됩니다. 
 
-![PostService](https://github.com/user-attachments/assets/dbfd2b48-4715-4d0c-8398-99e25a2ae9dd)
-
+![PostService](https://github.com/user-attachments/assets/07302c09-189c-4afc-8f04-276440709006)
 
 필드로 PostRepository와 DTO 변환을 위한 Mapper가 존재합니다. Repository 설계 시 searchPosts에 사용될 검색 쿼리를 분리할 Repository가 추가될 예정입니다. 
 
