@@ -51,22 +51,22 @@ Photo 클래스 설계입니다. 각 필드가 private로 정의되었고 외래
 각 도메인 모델이 사용할 기본 repository로 복잡한 검색이나 특정 쿼리를 제외한 기본적인 repository입니다. Spring Data Jpa를 사용하여 기본 검색 외 추가 필드를 통한 검색이 추가되었습니다. 
 
 ### **3.1 UserRepository**
-![UserRepository_class](https://github.com/user-attachments/assets/819a94a5-1aa0-460c-87ff-a77b14df74ca)
+![UserRepository](https://github.com/user-attachments/assets/27b4fb44-2492-409a-8bf5-57ecdcc87a80)
 
 UserRepository 설계입니다. Spring Data Jpa를 사용하여 JpaRepository를 상속 받는 Interface로 정의되었으며 사용자 로그인 아이디와 email을 통한 검색이 추가되었습니다.
 
 ### **3.2 PostRepository**
-![PostRepository_class](https://github.com/user-attachments/assets/1669798c-3af8-4894-a602-08636bae8df8)
+![PostRepository](https://github.com/user-attachments/assets/daf0385f-d41b-4a83-b547-d6607cc21bae)
 
 PostRepository 설계입니다. 유저의 아이디로 해당 유저가 작성한 게시글을 조회하는 메서드가 추가되었습니다.
 
 ### **3.3 CommentRepository**
-![CommentRepository_class](https://github.com/user-attachments/assets/9495085f-20ea-4e1d-b242-2d7aa1f1b87c)
+![CommentRepository](https://github.com/user-attachments/assets/2a801032-95fc-43cc-9da4-40aca46c4ee4)
 
 CommentRepository 설계입니다. 게시글의 아이디로 댓글을 조회하는 메서드와 부모 댓글의 아이디로 댓글을 조회하는 메서드가 추가되었습니다.
 
 ### **3.4 PhotoRepository**
-![PhotoRepository class](https://github.com/user-attachments/assets/877fb662-ec15-4249-ab58-63be2ace2cf9)
+![PhotoRepository](https://github.com/user-attachments/assets/6c9bed35-adb8-44e3-b4e1-1e2b65781ec7)
 
 PhotoRepository 설계입니다. 게시글 아이디로 photo를 조회하는 메서드가 추가되었습니다. 
 
