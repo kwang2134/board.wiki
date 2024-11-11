@@ -12,3 +12,5 @@
 * 2024.10.12: A new file - Class_Design_Specification_UseCase_v1.0.md has been added.
 * 2024.10.27: A new file - Class_Design_Specification_Application_v1.0.md has been added.
 * 2024.11.02: A new file - Class_Design_Specification_Adapters(except_controller)_v1.0.md has been added.
+* 2024.11.11: Modified - Fix the Repository relationship arrows in the Class_Design_Specification_Domain file, updated to v1.1.
+* 2024.11.11: Modified - Fix the Service relationship arrows in the Class_Design_Specification_Application file, updated to v1.1.
