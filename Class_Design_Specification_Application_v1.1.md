@@ -13,7 +13,7 @@ User 엔티티 데이터 전송에 사용될 UserDTO 입니다. 비밀번호와 
 ### **2.2 application.service.UserService**
 User 도메인의 비즈니스 로직이 들어있는 Service 클래스입니다. UserCrudUseCase 인터페이스와 LoginUseCase 인터페이스를 상속받아 구현됩니다. 
 
-![UserService](https://github.com/user-attachments/assets/3380387a-531e-40fd-965f-a61dfb45a4b8)
+![UserService](https://github.com/user-attachments/assets/2949a904-fb35-4688-92d6-7a5326d4422a)
 
 
 필드로 UserRepository와 DTO 변환 클래스인 Mapper를 가지고 있습니다. 
@@ -36,7 +36,7 @@ Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 �
 ### **3.3 application.service.PostService**
 Post 도메인의 비즈니스 로직이 정의된 클래스입니다. PostCrudUseCase 인터페이스와 RecommendPostUsecase 인터페이스를 상속받아 구현됩니다. 
 
-![PostService](https://github.com/user-attachments/assets/4073449c-683b-494f-822f-32324028549f)
+![PostService](https://github.com/user-attachments/assets/f73c2d1c-6724-4d44-b25a-a543b699a864)
 
 필드로 PostRepository와 DTO 변환을 위한 Mapper가 존재합니다. Repository 설계 시 searchPosts에 사용될 검색 쿼리를 분리할 Repository가 추가될 예정입니다. 
 
@@ -54,7 +54,7 @@ Post와 마찬가지로 엔티티와 비슷한 형태입니다.
 ### **4.2 application.service.CommentService**
 Comment 도메인의 비즈니스 로직이 정의된 클래스입니다. CommentCrudUseCase를 상속받아 구현됩니다. 
 
-![CommentService](https://github.com/user-attachments/assets/a9821ada-a6f2-4dcd-a65b-7a047dc8ec81)
+![CommentService](https://github.com/user-attachments/assets/d7038f37-7afe-4f61-8058-d04cf861bdf7)
 
 
 필드로 CommentRepository와 DTO 변환을 위한 Mapper가 존재합니다.
@@ -73,6 +73,6 @@ Photo 엔티티 데이터 전송에 사용될 PhotoDTO 입니다.
 ### **5.2 application.service.PhotoService**
 Photo 도메인의 비즈니스 로직이 정의된 클래스입니다. PhotoCrudUseCase를 상속받아 구현되었습니다. 
 
-![PhotoService](https://github.com/user-attachments/assets/142e3ca6-7eee-4b3f-9bb5-cf17602274f8)
+![PhotoService](https://github.com/user-attachments/assets/4fda43c2-fe2f-4627-adaf-5af172a442e9)
 
 필드로 PhotoRepository와 DTO 변환을 위한 Mapper가 존재합니다.
