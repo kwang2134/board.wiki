@@ -14,7 +14,7 @@ User 엔티티의 인증을 담당할 클래스입니다. Spring security를 사
 ### **2.2 adaters.mapper.UserMapper**
 User 엔티티와 DTO 간 변환을 담당할 클래스입니다. 엔티티를 DTO로 DTO를 엔티티로 변화하는 메서드가 존재합니다.
 
-![UserMapper](https://github.com/user-attachments/assets/e1c29359-5db6-4fac-9795-082149683365)
+![UserMapper](https://github.com/user-attachments/assets/e0e2f068-e1fc-4b7c-8783-cebae3594b9f)
 
 # **3. post.adaters**
 post 패키지 adaters 하위 설계입니다. Post의 경우 글 제목, 글 내용, 글 작성자를 통한 게시글 검색이 존재해 복잡한 동적 쿼리를 담당하는 Repository를 따로 구성하였습니다. 
@@ -29,7 +29,7 @@ Spring Data Jpa의 커스텀 Repository로 구현하지 않고 Jpa EntityManger�
 ### **3.2 adaters.mapper.PostMapper**
 Post 엔티티와 DTO 간 변환을 담당할 클래스입니다. 엔티티를 DTO로 DTO를 엔티티로 변화하는 메서드가 존재합니다.
 
-![PostMapper](https://github.com/user-attachments/assets/8bec5fb0-9b57-499c-996d-e64753440ec9)
+![PostMapper](https://github.com/user-attachments/assets/f98b5b69-bc5b-465b-a51a-5edee2ea0c16)
 
 # **4. comment.adaters**
 comment 패키지 adaters 하위 설계입니다. User와 마찬가지로 Spring Data Jpa Repository로 충분하다고 생각했기에 persistence 아래 클래스는 제거 되었습니다.
@@ -37,7 +37,7 @@ comment 패키지 adaters 하위 설계입니다. User와 마찬가지로 Spring
 ### **4.1 adaters.mapper.CommentMapper**
 comment 엔티티와 DTO 간 변환을 담당할 클래스입니다. 엔티티를 DTO로 DTO를 엔티티로 변화하는 메서드가 존재합니다.
 
-![CommentMapper](https://github.com/user-attachments/assets/29f3ef3f-2c58-4b1e-b585-1467829b3b07)
+![CommentMapper](https://github.com/user-attachments/assets/3a682553-c8f5-4de0-bfff-574f026b3b72)
 
 # **5. photo.adaters**
 photo 패키지 adaters 하위 설계입니다. Photo 역시 persistence 하위 클래스는 제거 되었습니다.
