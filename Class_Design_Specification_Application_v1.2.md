@@ -32,10 +32,12 @@ Post 엔티티 응답에 사용될 DTO입니다. 회원 전용 DTO로 회원이 
 
 ### **3.1.2 application.dto.PostDTO.NonUserRequest**
 비회원 유저들을 위한 DTO입니다. 비회원 유저가 게시글 등록 및 삭제 요청 시 데이터 전송을 담당하게 됩니다. 회원 아이디 대신 게시글 표기 이름과 비밀번호를 가지고 있습니다. 
+
 ![Post NURequest](https://github.com/user-attachments/assets/c0d66893-aab5-4841-8c1e-6c8406e95ac4)
 
 ### **3.1.3 application.dto.PostDTO.Response**
 응답에 사용될 DTO입니다. 게시글 조회를 위한 데이터 전송을 담당하고 있습니다.
+
 ![Post Response](https://github.com/user-attachments/assets/ca1dc988-8aa4-493e-827a-f92199bcb921)
 
 ### **3.2 application.dto.PostSearchCond**
@@ -61,10 +63,12 @@ Comment 엔티티 회원 요청에 사용될 DTO입니다. 회원이 댓글 작�
 
 ### **4.1.2 application.dto.CommentDTO.NonUserRequest**
 비회원 요청을 담당할 DTO입니다. 비회원 댓글 작성 및 수정 요청에 사용됩니다.
+
 ![comt NURequest](https://github.com/user-attachments/assets/75422f02-511e-4a7f-921a-fd573b268c70)
 
 ### **4.1.3 application.dto.CommentDTO.Response**
 Comment 엔티티 응답에 사용될 DTO입니다. 게시글 조회 시 출력될 댓글 데이터 전송을 담당합니다. 
+
 ![comt Response](https://github.com/user-attachments/assets/b474ad3e-a1c2-4b72-a3e0-052e3c065f92)
 
 ### **4.2 application.service.CommentService**
@@ -88,3 +92,5 @@ Photo 도메인의 비즈니스 로직이 정의된 클래스입니다. PhotoCru
 ![PhotoService](https://github.com/user-attachments/assets/c9615026-5482-4c08-bca5-8400a6a2e988)
 
 필드로 PhotoRepository와 DTO 변환을 위한 Mapper가 존재합니다.
+---
+DTO 구조 참고: https://github.com/hojunnnnn/board?tab=readme-ov-file#1-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C
