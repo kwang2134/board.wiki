@@ -27,7 +27,7 @@ Comment 클래스 설계입니다. 댓글 삭제 여부를 나타내는 idDelete
 
 
 ### **2.4 Photo Class**
-![Photo_class_scale](https://github.com/user-attachments/assets/c718d3d4-0e76-45d2-a7dc-9c7a7f4f0810)
+![Photo_class](https://github.com/user-attachments/assets/9f161c9e-26e6-49e3-bcb4-f48b359302d6)
 
 Photo 클래스 설계입니다. 각 필드가 private로 정의되었고 외래키인 post 객체가 존재합니다.
 
