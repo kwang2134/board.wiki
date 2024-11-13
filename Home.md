@@ -18,3 +18,4 @@
 * 2024.11.12: Modified - Modification due to changes in the DTO structure, Class_Design_Specification_UseCase file, updated to v1.1.
 * 2024.11.12: Modified - Modification due to changes in the DTO structure, Class_Design_Specification_Application file, updated to v1.2.
 * 2024.11.12: Modified - Modification due to changes in the DTO structure, Class_Design_Specification_Adapters(except_controller) file, updated to v1.1.
+* 2024.11.13: A new file - Class_Design_Specification_Adapters(controller)_v1.0.md has been added.
