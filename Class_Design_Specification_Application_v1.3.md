@@ -10,9 +10,9 @@ User 엔티티 요청에 사용될 DTO입니다. 회원가입, 회원 정보 수
 ![User Request](https://github.com/user-attachments/assets/efe64d3a-7592-4252-9e6e-b6204da4a63e)
 
 ### **2.1.2 application.dto.UserDTO.Response**
-User 엔티티 응답에 사용될 DTO입니다. 회원 정보 조회 시 데이터 전송을 위해 사용합니다.
+User 엔티티 응답에 사용될 DTO입니다. 회원 정보 조회 시 데이터 전송을 위해 사용합니다. 해당 회원이 작성한 게시글들을 볼 수 있습니다.
 
-![User Response](https://github.com/user-attachments/assets/822e4eab-2b19-43af-90f6-7a9e19eb34ec)
+![UserDTO Response](https://github.com/user-attachments/assets/197cb1e9-04a1-4b4e-b3ba-851d23b6c039)
 
 ### **2.2 application.service.UserService**
 User 도메인의 비즈니스 로직이 들어있는 Service 클래스입니다. UserCrudUseCase 인터페이스와 LoginUseCase 인터페이스를 상속받아 구현됩니다. 
@@ -39,6 +39,11 @@ Post 엔티티 응답에 사용될 DTO입니다. 회원 전용 DTO로 회원이 
 응답에 사용될 DTO입니다. 게시글 조회를 위한 데이터 전송을 담당하고 있습니다.
 
 ![Post Response](https://github.com/user-attachments/assets/ca1dc988-8aa4-493e-827a-f92199bcb921)
+
+### **3.1.4 application.dto.PostDTO.UserInfoResponse**
+회원 정보 조회 시 해당 회원이 작성한 게시글 전달을 위해 사용되는 DTO입니다. 
+
+![PostDTO UserInfoResponse](https://github.com/user-attachments/assets/f1ccc183-af76-4467-93b6-7a562263f600)
 
 ### **3.2 application.dto.PostSearchCond**
 Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 검색, 내용 검색, 작성자 검색 등을 조합한 검색을 위해 사용됩니다.
