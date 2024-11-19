@@ -20,3 +20,4 @@
 * 2024.11.12: Modified - Modification due to changes in the DTO structure, Class_Design_Specification_Adapters(except_controller) file, updated to v1.1.
 * 2024.11.13: A new file - Class_Design_Specification_Adapters(controller)_v1.0.md has been added.
 * 2024.11.14: Modified - The structure of UserDTO.Response has been changed, and a new DTO, PostDTO.UserInfoResponse, has been added to Post. The Class Design Specification for the application has been updated to version 1.3.
+* 2024.11.19: A new file - Front‐end_Design_Specification_Post_v1.0.md has been added.
