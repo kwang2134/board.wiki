@@ -107,7 +107,7 @@
 ![post-write](https://github.com/user-attachments/assets/934771cc-7e16-49d4-846c-5bbe2be61314)
 
 ## **3.4 post-edit**
-게시글 조회 페이지에서 수정 버튼 클릭 시 연결되는 게시글 수정 페이지입니다. 게시글 작성 페이지와 거의 유사한 형태를 띠고 있습니다. 
+게시글 조회 페이지에서 수정 버튼 클릭 시 연결되는 게시글 수정 페이지입니다. 수정의 경우 제목, 글 내용, 게시글 타입만 수정이 가능합니다. 비회원 작성글 수정 시 작성했던 닉네임, 패스워드는 변경이 불가능합니다.
 
 | 필드명 | 타입 |
 |--------|------|
@@ -123,6 +123,7 @@
 
 **디자인**
 
-![post-edit](https://github.com/user-attachments/assets/1598c748-dc2e-4f2b-ac5f-5a67bd72d6eb)
+![post-edit](https://github.com/user-attachments/assets/5956728d-c758-4d90-9419-b8b0a2bb39bf)
+
 
 
