@@ -23,3 +23,4 @@
 
 ## **6. 프론트 엔드 설계서**
 - [Front-end_Design - Post](Front‐end_Design_Specification_Post_v1.0)
+- [Front-end_Design - User](Front‐end_Design_Specification_User_v1.0)
