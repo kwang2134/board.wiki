@@ -22,4 +22,4 @@
 * 2024.11.14: Modified - The structure of UserDTO.Response has been changed, and a new DTO, PostDTO.UserInfoResponse, has been added to Post. The Class Design Specification for the application has been updated to version 1.3.
 * 2024.11.19: A new file - Front‐end_Design_Specification_Post_v1.0.md has been added.
 * 2024.11.21: A new file - Front‐end_Design_Specification_User_v1.0.md has been added.
-* 2024.11.24: A new file - Final Design Specification_v1.0.md has been added.
+* 2024.11.24: A new file - Final_Design_Specification_v1.0.md has been added.
