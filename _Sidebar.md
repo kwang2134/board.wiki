@@ -26,4 +26,4 @@
 - [Front-end_Design - User](Front‐end_Design_Specification_User_v1.0)
 
 ## **7. 설계서 최종**
-- [Final Design Specification](Final Design Specification_v1.0)
+- [Final_Design_Specification](Final_Design_Specification_v1.0)
