@@ -34,6 +34,7 @@ com.kwang.board
 │   │   │   ├── UserMapper.java
 │   ├── usecase
 │   │   ├── UserCrudUseCase.java
+│   │   ├── LoginUseCase.java
 ├── post
 │   ├── application
 │   │   ├── service
