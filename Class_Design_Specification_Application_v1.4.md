@@ -4,6 +4,9 @@ application 패키지 내부 클래스 설계입니다. 유스케이스 설계�
 # **2. user.application**
 user 패키지 application 하위 설계입니다. User 엔티티에 대한 DTO와 Service 클래스가 존재합니다.
 
+## **2.1 클라이언트 통신 DTO**
+클라이언트와 통신할 API 스펙에 사용될 DTO 입니다. User에 관한 통신에 사용됩니다.
+
 ### **2.1.1 application.dto.UserDTO.Request**
 User 엔티티 요청에 사용될 DTO입니다. 회원가입, 회원 정보 수정 등 요청 정보 전송을 위해 사용됩니다.
 
@@ -14,16 +17,27 @@ User 엔티티 응답에 사용될 DTO입니다. 회원 정보 조회 시 데이
 
 ![UserDTO Response](https://github.com/user-attachments/assets/197cb1e9-04a1-4b4e-b3ba-851d23b6c039)
 
-### **2.2 application.service.UserService**
+## **2.2 내부 전송 DTO**
+내부 계층 간 데이터 전송에 사용될 DTO 입니다. User에 관한 데이터 전송에 사용됩니다.
+
+### **2.2.1 application.dto.UserUpdateDTO**
+User 엔티티 수정을 위한 데이터 전송 DTO 입니다. User 정보를 수정에 사용되는 username, password, email 값 들을 가지고 있습니다.
+![UserUdateDTO](https://github.com/user-attachments/assets/e7e03219-cf37-43b8-857f-dbc64ae8c80d)
+
+
+### **2.3 application.service.UserService**
 User 도메인의 비즈니스 로직이 들어있는 Service 클래스입니다. UserCrudUseCase 인터페이스와 LoginUseCase 인터페이스를 상속받아 구현됩니다. 
 
-![UserService](https://github.com/user-attachments/assets/5f06fd78-0d8a-4b8b-b387-d719725164fe)
+![UserService](https://github.com/user-attachments/assets/550f0244-6da6-46b7-9bc1-a5a9eeb0863d)
 
 
 필드로 UserRepository를 가지고 있습니다. 
 
 # **3. post.application**
 post 패키지 application 하위 설계입니다. Post 엔티티에 대한 DTO, 검색 조건을 위한 PostSearchCond와 비즈니스 로직이 담긴 Service 클래스가 존재합니다.
+
+## **3.1 클라이언트 통신 DTO**
+클라이언트와 통신할 API 스펙에 사용될 DTO 입니다. Post에 관한 통신에 사용됩니다.
 
 ### **3.1.1 application.dto.PostDTO.UserRequest**
 Post 엔티티 응답에 사용될 DTO입니다. 회원 전용 DTO로 회원이 게시글 등록 및 수정 요청의 경우 데이터 전송을 담당하게 됩니다. MultipartFile로 이미지 파일 리스트를 가집니다. 
@@ -45,21 +59,31 @@ Post 엔티티 응답에 사용될 DTO입니다. 회원 전용 DTO로 회원이 
 
 ![PostDTO UserInfoResponse](https://github.com/user-attachments/assets/f1ccc183-af76-4467-93b6-7a562263f600)
 
-### **3.2 application.dto.PostSearchCond**
+### **3.1.5 application.dto.PostSearchCond**
 Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 검색, 내용 검색, 작성자 검색 등을 조합한 검색을 위해 사용됩니다.
 
 ![PostSearchCond](https://github.com/user-attachments/assets/7c7594f4-f3bf-4f9a-bfaa-bab1be5fb23e)
 
+## **3.2 내부 전송 DTO**
+계층 간 내부 데이터 전송에 사용되는 DTO 입니다. Post에 관한 데이터 전송 시 사용됩니다.
+
+### **3.2.1 application.dto.PostUpdateDTO**
+게시글 수정에 관한 DTO로 게시글 내용, 제목, 타입에 대한 값 들을 가지고 있습니다.
+
+![PostUpdateDTO](https://github.com/user-attachments/assets/6469782b-0516-4f55-9784-3c9e06f22357)
 
 ### **3.3 application.service.PostService**
 Post 도메인의 비즈니스 로직이 정의된 클래스입니다. PostCrudUseCase 인터페이스와 RecommendPostUsecase 인터페이스를 상속받아 구현됩니다. 
 
-![PostService](https://github.com/user-attachments/assets/dc31213b-ca16-4416-ade5-bb69fae65344)
+![PostService](https://github.com/user-attachments/assets/4a9dd155-84d6-4969-8ebf-06f55fa47e26)
 
 필드로 PostRepository가 존재합니다. 
 
 # **4. comment.application**
 comment 패키지 application 하위 설계입니다. Comment 엔티티의 DTO와 Service 클래스가 존재합니다.
+
+## **4.1 클라이언트 통신 DTO**
+클라이언트와 통신할 API 스펙에 사용될 DTO 입니다. Comment에 관한 통신에 사용됩니다.
 
 ### **4.1.1 application.dto.CommentDTO.UserRequest**
 Comment 엔티티 회원 요청에 사용될 DTO입니다. 회원이 댓글 작성 및 수정 요청 시 데이터 전송을 담당합니다.
@@ -76,10 +100,18 @@ Comment 엔티티 응답에 사용될 DTO입니다. 게시글 조회 시 출력�
 
 ![comt Response](https://github.com/user-attachments/assets/b474ad3e-a1c2-4b72-a3e0-052e3c065f92)
 
-### **4.2 application.service.CommentService**
+## **4.2 내부 전송 DTO**
+계층 간 내부 데이터 전송에 사용되는 DTO 입니다. Post에 관한 데이터 전송 시 사용됩니다.
+
+### **4.2.1 application.dto.CommentUpdateDTO**
+댓글 수정에 대한 정보를 가진 DTO 입니다. 댓글 내용에 대한 값을 가지고 있습니다.
+
+![CommentUpdateDTO](https://github.com/user-attachments/assets/1fe4b6af-8ef8-48bb-a73d-60d48f4f0529)
+
+### **4.3 application.service.CommentService**
 Comment 도메인의 비즈니스 로직이 정의된 클래스입니다. CommentCrudUseCase를 상속받아 구현됩니다. 
 
-![CommentService](https://github.com/user-attachments/assets/2ccc15cf-4ab6-4c17-ab11-fd342449b00f)
+![CommentService](https://github.com/user-attachments/assets/8bad3b8b-c8d8-4e24-83cd-9399c1f84ece)
 
 필드로 CommentRepository가 존재합니다.
 
