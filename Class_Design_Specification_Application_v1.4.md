@@ -17,10 +17,10 @@ User 엔티티 응답에 사용될 DTO입니다. 회원 정보 조회 시 데이
 ### **2.2 application.service.UserService**
 User 도메인의 비즈니스 로직이 들어있는 Service 클래스입니다. UserCrudUseCase 인터페이스와 LoginUseCase 인터페이스를 상속받아 구현됩니다. 
 
-![UserService](https://github.com/user-attachments/assets/498475b5-201c-4610-8910-adecafe973e1)
+![UserService](https://github.com/user-attachments/assets/5f06fd78-0d8a-4b8b-b387-d719725164fe)
 
 
-필드로 UserRepository와 DTO 변환 클래스인 Mapper를 가지고 있습니다. 
+필드로 UserRepository를 가지고 있습니다. 
 
 # **3. post.application**
 post 패키지 application 하위 설계입니다. Post 엔티티에 대한 DTO, 검색 조건을 위한 PostSearchCond와 비즈니스 로직이 담긴 Service 클래스가 존재합니다.
@@ -54,9 +54,9 @@ Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 �
 ### **3.3 application.service.PostService**
 Post 도메인의 비즈니스 로직이 정의된 클래스입니다. PostCrudUseCase 인터페이스와 RecommendPostUsecase 인터페이스를 상속받아 구현됩니다. 
 
-![PostService](https://github.com/user-attachments/assets/7e0c7910-e6d7-453a-89f6-817e15d87b29)
+![PostService](https://github.com/user-attachments/assets/dc31213b-ca16-4416-ade5-bb69fae65344)
 
-필드로 PostRepository와 DTO 변환을 위한 Mapper가 존재합니다. 
+필드로 PostRepository가 존재합니다. 
 
 # **4. comment.application**
 comment 패키지 application 하위 설계입니다. Comment 엔티티의 DTO와 Service 클래스가 존재합니다.
@@ -79,9 +79,9 @@ Comment 엔티티 응답에 사용될 DTO입니다. 게시글 조회 시 출력�
 ### **4.2 application.service.CommentService**
 Comment 도메인의 비즈니스 로직이 정의된 클래스입니다. CommentCrudUseCase를 상속받아 구현됩니다. 
 
-![comtService](https://github.com/user-attachments/assets/a68c5715-ccc1-49cd-a9f0-2b2c93a81916)
+![CommentService](https://github.com/user-attachments/assets/2ccc15cf-4ab6-4c17-ab11-fd342449b00f)
 
-필드로 CommentRepository와 DTO 변환을 위한 Mapper가 존재합니다.
+필드로 CommentRepository가 존재합니다.
 
 # **5. photo.application**
 photo 패키지 application 하위 설계입니다. Photo 엔티티의 DTO와 Service 클래스가 존재합니다.
@@ -94,8 +94,8 @@ Photo 엔티티 데이터 전송에 사용될 PhotoDTO입니다. 이미지 파�
 ### **5.2 application.service.PhotoService**
 Photo 도메인의 비즈니스 로직이 정의된 클래스입니다. PhotoCrudUseCase를 상속받아 구현되었습니다. 
 
-![PhotoService](https://github.com/user-attachments/assets/c9615026-5482-4c08-bca5-8400a6a2e988)
+![PhotoService](https://github.com/user-attachments/assets/c4c59fce-35cf-448a-8fff-2c32f6163b83)
 
-필드로 PhotoRepository와 DTO 변환을 위한 Mapper가 존재합니다.
+필드로 PhotoRepository가 존재합니다.
 ---
 DTO 구조 참고: https://github.com/hojunnnnn/board?tab=readme-ov-file#1-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C
