@@ -55,10 +55,15 @@ Photo 클래스 설계입니다. 각 필드가 private로 정의되었고 외래
 
 UserRepository 설계입니다. Spring Data Jpa를 사용하여 JpaRepository를 상속 받는 Interface로 정의되었으며 사용자 로그인 아이디와 email을 통한 검색이 추가되었습니다.
 
-### **3.2 PostRepository**
+### **3.2.1 PostRepository**
 ![PostRepository](https://github.com/user-attachments/assets/daf0385f-d41b-4a83-b547-d6607cc21bae)
 
 PostRepository 설계입니다. 유저의 아이디로 해당 유저가 작성한 게시글을 조회하는 메서드가 추가되었습니다.
+
+### **3.2.2 PostQueryRepository**
+![PostQueryRepository](https://github.com/user-attachments/assets/c2c1b807-72f6-4328-a68a-37efcfd81dae)
+
+조건을 통한 게시글 검색을 위한 repository입니다. JPA 리포지토리를 상속 받지 않는 인터페이스로 adapters 패키지 아래에 구현체가 존재합니다.
 
 ### **3.3 CommentRepository**
 ![CommentRepository](https://github.com/user-attachments/assets/2a801032-95fc-43cc-9da4-40aca46c4ee4)
