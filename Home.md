@@ -24,3 +24,4 @@
 * 2024.11.21: A new file - Front‐end_Design_Specification_User_v1.0.md has been added.
 * 2024.11.24: A new file - Final_Design_Specification_v1.0.md has been added.
 * 2024.11.26: Modified - Change in use case and service specifications (DTO -> pure entity), Class_Design_Specification_UseCase, Application, updated to v1.2, v.1.4
+* 2024.11.27: Modified - PostQueryRepository Interface added: Change from service -> adapters dependency to service -> domain dependency, Class_Design_Specification_Domain, updated to v1.3
