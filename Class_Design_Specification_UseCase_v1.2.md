@@ -20,12 +20,12 @@ User login을 정의한 유스케이스입니다. 현재는 로그인에 관한 
 Post 도메인 패키지 아래의 유스케이스입니다. CRUD 유스케이스와 인기글에 대한 RecommendUseCase가 존재합니다.
 
 **PostUseCase**
-![PostCrud](https://github.com/user-attachments/assets/42d25ac6-86fd-4f04-95b4-f356812da6a7)
+![PostCrud](https://github.com/user-attachments/assets/4a6c34f3-7308-408c-9aa7-c5fecf97c1a0)
 
 Post의 CRUD를 정의한 유스케이스입니다. 게시글 생성, 수정, 삭제, 조회가 존재하며 조회에는 선택한 게시글 내용에 대한 조회와 각종 검색 조건들을 통한 검색이 존재합니다. 검색 조건에 사용될 PostSearchCond 클래스가 post.application.dto 아래에 새로 생성되었습니다. 
 
 **RecommendPostUseCase**
-![RecomPost](https://github.com/user-attachments/assets/4c608a65-82df-4c34-87ba-ef93e14714b6)
+![Recom](https://github.com/user-attachments/assets/c402857a-df4d-48ee-a324-a09edf2e3ad5)
 Post의 추천 기능과 관련된 유스케이스입니다. 추천과 비추천 수를 조작하는 메서드와 인기글 변경 메서드 그리고 인기글 조회를 위한 메서드가 존재합니다.
 
 ## **2.3 Comment_Domain**
