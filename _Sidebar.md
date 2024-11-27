@@ -15,7 +15,7 @@
 [Database_Design_Specification](Database_Design_Specification_v1.0)
 
 ## **5. 클래스 설계서**
-- [Class_Design - Domain](Class_Design_Specification_Domain_v1.2)
+- [Class_Design - Domain](Class_Design_Specification_Domain_v1.3)
 - [Class_Design - UseCase](Class_Design_Specification_UseCase_v1.2)
 - [Class_Design - Application](Class_Design_Specification_Application_v1.4)
 - [Class_Design - Adapters(except_controller)](Class_Design_Specification_Adapters(except_controller)_v1.1)
