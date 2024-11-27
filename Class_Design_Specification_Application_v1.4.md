@@ -75,7 +75,7 @@ Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 �
 ### **3.3 application.service.PostService**
 Post 도메인의 비즈니스 로직이 정의된 클래스입니다. PostCrudUseCase 인터페이스와 RecommendPostUsecase 인터페이스를 상속받아 구현됩니다. 
 
-![PostService](https://github.com/user-attachments/assets/4a9dd155-84d6-4969-8ebf-06f55fa47e26)
+![PostService](https://github.com/user-attachments/assets/2af4ebcb-d922-4393-9764-1d92f8232f8a)
 
 필드로 PostRepository가 존재합니다. 
 
