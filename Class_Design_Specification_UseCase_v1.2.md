@@ -4,7 +4,7 @@
 # **2. UseCase**
 각 도메인 패키지 아래의 usecase 패키지가 입니다. 기본적인 CRUD를 구현한 유스케이스와 부가 기능을 가진 유스케이스가 존재합니다.
 
-## **2.1 User_Domain**
+## **2.1 User**
 User 도메인 패키지 아래의 유스케이스 입니다. CRUD 유스케이스와 login 유스케이스로 분리되어 있습니다.
 
 **UserCrudUseCase**
@@ -16,7 +16,7 @@ User CRUD를 정의한 유스케이스입니다. 회원 가입, 수정, 삭제, 
 ![UserLogin](https://github.com/user-attachments/assets/72a4fe4d-21c7-4fa9-a564-e58e041770ec)
 User login을 정의한 유스케이스입니다. 현재는 로그인에 관한 유스케이스 밖에 존재하지 않으나 차후 아이디 찾기나 비밀번호 찾기와 같은 서비스가 추가될 가능성이 있습니다.
 
-## **2.2 Post_Domain**
+## **2.2 Post**
 Post 도메인 패키지 아래의 유스케이스입니다. CRUD 유스케이스와 인기글에 대한 RecommendUseCase가 존재합니다.
 
 **PostUseCase**
@@ -28,14 +28,14 @@ Post의 CRUD를 정의한 유스케이스입니다. 게시글 생성, 수정, �
 ![Recom](https://github.com/user-attachments/assets/c402857a-df4d-48ee-a324-a09edf2e3ad5)
 Post의 추천 기능과 관련된 유스케이스입니다. 추천과 비추천 수를 조작하는 메서드와 인기글 변경 메서드 그리고 인기글 조회를 위한 메서드가 존재합니다.
 
-## **2.3 Comment_Domain**
+## **2.3 Comment**
 Comment 도메인 패키지 아래의 유스케이스입니다. CRUD 유스케이스가 정의되어 있습니다.
-![ComtCrud](https://github.com/user-attachments/assets/9232d9de-285b-4584-8e43-b09b78771d8b)
+![Comment](https://github.com/user-attachments/assets/aea3ead1-c09e-4ea9-938b-198d8877c1f0)
 Comment의 CRUD가 정의된 유스케이스입니다. 댓글 생성, 수정, 삭제, 조회가 존재합니다.
 
-## **2.4 Photo_Domain**
+## **2.4 Photo**
 Photo 도메인 패키지 아래의 유스케이스입니다. CRUD 유스케이스가 정의되어 있습니다.
-![PhotoCrud](https://github.com/user-attachments/assets/e17d8e9c-b7d6-4bec-a9d5-fba5f6f93e3b)
+![Photo](https://github.com/user-attachments/assets/82f94dd7-188e-4401-9d07-d39e0476cd3a)
 Photo의 CRUD가 정의된 유스케이스입니다. Photo의 경우 이미지 파일에 대한 엔티티로 수정 시 존재하는 이미지를 삭제 후 새로 삽입하게 되어 수정에 관한 메서드는 존재하지 않습니다. 
 
 
