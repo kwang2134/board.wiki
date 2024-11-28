@@ -111,7 +111,7 @@ Comment 엔티티 응답에 사용될 DTO입니다. 게시글 조회 시 출력�
 ### **4.3 application.service.CommentService**
 Comment 도메인의 비즈니스 로직이 정의된 클래스입니다. CommentCrudUseCase를 상속받아 구현됩니다. 
 
-![CommentService](https://github.com/user-attachments/assets/8bad3b8b-c8d8-4e24-83cd-9399c1f84ece)
+![CommentService](https://github.com/user-attachments/assets/56d09f39-f49e-4c4b-91ea-936f07de4b1b)
 
 필드로 CommentRepository가 존재합니다.
 
@@ -126,8 +126,8 @@ Photo 엔티티 데이터 전송에 사용될 PhotoDTO입니다. 이미지 파�
 ### **5.2 application.service.PhotoService**
 Photo 도메인의 비즈니스 로직이 정의된 클래스입니다. PhotoCrudUseCase를 상속받아 구현되었습니다. 
 
-![PhotoService](https://github.com/user-attachments/assets/c4c59fce-35cf-448a-8fff-2c32f6163b83)
+![PhotoService](https://github.com/user-attachments/assets/074c130f-daa6-4387-8460-296a978191d5)
 
-필드로 PhotoRepository가 존재합니다.
+이미지를 본문 내용에 포함 시키는 방법을 사용할 예정으로 이미지 추가 시 해당 이미지가 tempUpload를 통해 임시 저장되고 게시글 등록 시 upload가 진행됩니다. 매일 특정 시간에 임시 저장 파일들을 실행시키는 메서드가 존재합니다.
 ---
 DTO 구조 참고: https://github.com/hojunnnnn/board?tab=readme-ov-file#1-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C
