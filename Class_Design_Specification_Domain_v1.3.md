@@ -27,9 +27,9 @@ Comment 클래스 설계입니다. 댓글 삭제 여부를 나타내는 idDelete
 
 
 ### **2.4 Photo Class**
-![Photo_class](https://github.com/user-attachments/assets/9f161c9e-26e6-49e3-bcb4-f48b359302d6)
+![Photo_class](https://github.com/user-attachments/assets/b2cbf048-ec0d-4421-9da0-0ef412412f34)
 
-Photo 클래스 설계입니다. 각 필드가 private로 정의되었고 외래키인 post 객체가 존재합니다.
+Photo 클래스 설계입니다. MultipartFile을 통한 이미지를 다루는 엔티티로 원본 이미지의 이름, 저장용 이미지 이름, 그리고 저장 경로가 존재합니다.
 
 ### **2.5 BaseEntity Class**
 ![BaseEntity_class_scale](https://github.com/user-attachments/assets/b47b3afa-b4b1-4bcf-a6e5-f401c9c3128d)
