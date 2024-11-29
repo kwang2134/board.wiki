@@ -75,9 +75,9 @@ Post를 검색하기 위한 조건이 들어있는 클래스입니다. 제목 �
 ### **3.3 application.service.PostService**
 Post 도메인의 비즈니스 로직이 정의된 클래스입니다. PostCrudUseCase 인터페이스와 RecommendPostUsecase 인터페이스를 상속받아 구현됩니다. 
 
-![PostService](https://github.com/user-attachments/assets/1e9c0481-4f2a-4490-8ef4-1ec9be296385)
+![PostService](https://github.com/user-attachments/assets/0ff4c86b-f183-4e16-9771-797df3c189ad)
 
-필드로 PostRepository가 존재합니다. 
+필드로 PostRepository, PostQueryRepository가 존재합니다. 
 
 # **4. comment.application**
 comment 패키지 application 하위 설계입니다. Comment 엔티티의 DTO와 Service 클래스가 존재합니다.
@@ -111,9 +111,9 @@ Comment 엔티티 응답에 사용될 DTO입니다. 게시글 조회 시 출력�
 ### **4.3 application.service.CommentService**
 Comment 도메인의 비즈니스 로직이 정의된 클래스입니다. CommentCrudUseCase를 상속받아 구현됩니다. 
 
-![CommentService](https://github.com/user-attachments/assets/56d09f39-f49e-4c4b-91ea-936f07de4b1b)
+![CommentService](https://github.com/user-attachments/assets/1743ea0f-ff25-4f23-a102-3f9ebab89572)
 
-필드로 CommentRepository가 존재합니다.
+필드로 CommentRepository, PostRepository가 존재합니다.
 
 # **5. photo.application**
 photo 패키지 application 하위 설계입니다. Photo 엔티티의 DTO와 Service 클래스가 존재합니다.
@@ -126,7 +126,7 @@ Photo 엔티티 데이터 전송에 사용될 PhotoDTO입니다. 이미지 파�
 ### **5.2 application.service.PhotoService**
 Photo 도메인의 비즈니스 로직이 정의된 클래스입니다. PhotoCrudUseCase를 상속받아 구현되었습니다. 
 
-![PhotoService](https://github.com/user-attachments/assets/074c130f-daa6-4387-8460-296a978191d5)
+![PhotoService](https://github.com/user-attachments/assets/ec3dc9a5-c9bf-4c6f-bb8c-18e92f61a714)
 
 이미지를 본문 내용에 포함 시키는 방법을 사용할 예정으로 이미지 추가 시 해당 이미지가 tempUpload를 통해 임시 저장되고 게시글 등록 시 upload가 진행됩니다. 매일 특정 시간에 임시 저장 파일들을 실행시키는 메서드가 존재합니다.
 ---
