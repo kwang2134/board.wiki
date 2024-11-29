@@ -35,7 +35,7 @@ Comment의 CRUD가 정의된 유스케이스입니다. 댓글 생성, 수정, �
 
 ## **2.4 Photo**
 Photo 도메인 패키지 아래의 유스케이스입니다. CRUD 유스케이스가 정의되어 있습니다.
-![Photo](https://github.com/user-attachments/assets/82f94dd7-188e-4401-9d07-d39e0476cd3a)
+![Photo](https://github.com/user-attachments/assets/bee0c857-f1c8-4db5-b2ae-2e6cf8e1ac29)
 Photo의 CRUD가 정의된 유스케이스입니다. Photo의 경우 이미지 파일에 대한 엔티티로 수정 시 존재하는 이미지를 삭제 후 새로 삽입하게 되어 수정에 관한 메서드는 존재하지 않습니다. 
 
 
